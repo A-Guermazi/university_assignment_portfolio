@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rapport de Projet - Programmation Web I (IIT)</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #1e293b;
+      background-color: #f8fafc;
+      line-height: 1.55;
+    }
+    .report-sheet {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: #ffffff;
+      padding: 2.5rem 3rem;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
+      border-radius: 0.75rem;
+    }
+    .report-header {
+      border-bottom: 3px solid #0d6efd;
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+    .tree-box {
+      background-color: #0f172a;
+      color: #e2e8f0;
+      padding: 1rem 1.25rem;
+      border-radius: 0.5rem;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.9rem;
+      white-space: pre;
+      overflow-x: auto;
+    }
+    .screenshot-slot {
+      border: 2px dashed #94a3b8;
+      border-radius: 0.5rem;
+      padding: 1.5rem;
+      text-align: center;
+      color: #64748b;
+      background-color: #f8fafc;
+    }
+    h2 {
+      color: #0f172a;
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-top: 1.75rem;
+      margin-bottom: 0.75rem;
+      border-left: 4px solid #0d6efd;
+      padding-left: 0.65rem;
+    }
+    @media print {
+      body { background: #ffffff; }
+      .report-sheet { box-shadow: none; margin: 0; padding: 0.5cm 1cm; max-width: 100%; }
+      .no-print { display: none !important; }
+      .page-break { page-break-before: always; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container text-center mt-3 no-print">
+    <button onclick="window.print()" class="btn btn-primary">
+      Imprimer / Enregistrer en PDF (Ctrl+P)
+    </button>
+    <a href="../index.html" class="btn btn-outline-secondary ms-2">Retour au site</a>
+  </div>
+
+  <main class="report-sheet">
+    <header class="report-header">
+      <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+        <div>
+          <p class="text-uppercase text-primary fw-bold mb-1 small">Institut International de Technologie (IIT) — 1ère Année GI</p>
+          <h1 class="h3 fw-bold mb-1">Rapport de Mini-Projet : Création d'un Site Web Personnel</h1>
+          <p class="mb-0 text-muted">Module : Programmation Web I &bull; Enseignant : Dr. Mohamed Karim Abdmouleh &bull; AU : 2026-2027</p>
+        </div>
+        <div class="text-md-end">
+          <p class="mb-0"><strong>Étudiant :</strong> Adem Guermazi</p>
+          <p class="mb-0"><strong>Date :</strong> Décembre 2026</p>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Objectif du Projet</h2>
+      <p>
+        Ce mini-projet a pour objectif de mettre en pratique les connaissances acquises durant le cours de
+        Programmation Web I à travers la conception, le développement et l'hébergement d'un site web personnel
+        complet, structuré avec des balises sémantiques HTML5, mis en forme avec CSS3 et Bootstrap 5, et
+        enrichi par des fonctionnalités interactives en JavaScript.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Arborescence du Projet</h2>
+      <p>L'organisation des dossiers et fichiers du site web est structurée comme suit :</p>
+      <div class="tree-box">projet web/
+├── index.html               # Page d'accueil (biographie, navigation, réseaux sociaux)
+├── parcours.html            # Parcours académique et diplômes obtenus
+├── competences.html         # Compétences informatiques (langages, SGBD, IDE, Agile)
+├── stages.html              # Stages réalisés et expériences professionnelles
+├── manifestations.html      # Manifestations scientifiques, formations et évènements
+├── matieres.html            # Matières étudiées et projets (PFE E-Invoicing, Lawyer ERP, Snake C/Raylib...)
+├── passions.html            # Passions, sports préférés et qualités personnelles
+├── quizz.html               # Quizz interactif (12 questions) avec calcul de note
+├── temoignage.html          # Témoignage personnel sur l'IIT
+├── contact.html             # Formulaire de contact avec validation JavaScript
+├── css/
+│   └── style.css            # Feuille de style externe personnalisée
+├── js/
+│   └── main.js              # Scripts JS (navigation active, filtres, contact, quizz)
+├── assets/
+│   └── img/                 # Images et photos personnelles du site
+├── rapport/
+│   └── rapport.html         # Présent rapport imprimable en PDF
+└── README.md                # Documentation et guide d'hébergement GitHub Pages</div>
+    </section>
+
+    <section>
+      <h2>3. Choix Techniques &amp; Balises Sémantiques</h2>
+      <ul>
+        <li><strong>HTML5 Sémantique :</strong> Utilisation systématique de <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;figure&gt;</code>, <code>&lt;figcaption&gt;</code>, <code>&lt;time&gt;</code>, <code>&lt;details&gt;</code> et <code>&lt;footer&gt;</code>.</li>
+        <li><strong>Feuilles de style :</strong> Combinaison de <strong>Bootstrap 5.3</strong> (grille responsive, cartes, formulaires, barres de progression) et d'une feuille de style externe <code>css/style.css</code>.</li>
+        <li><strong>JavaScript (ES6) :</strong> Détection automatique de la page active, bouton retour en haut, filtrage des TP/projets, validation du formulaire de contact et moteur complet du quizz (score, pourcentage et correction détaillée des 12 questions).</li>
+      </ul>
+    </section>
+
+    <section class="page-break">
+      <h2>4. Captures d'Écran des Pages Principales</h2>
+      <p class="text-muted small">Insérez ci-dessous les captures d'écran réalisées dans le navigateur avant d'exporter en PDF (Ctrl+P).</p>
+      <div class="row g-3">
+        <div class="col-12">
+          <div class="screenshot-slot">
+            <strong>Capture 1 : Page d'accueil (index.html)</strong><br>
+            <small>Remplacer cet encadré par une balise &lt;img&gt; vers la capture de la page d'accueil.</small>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="screenshot-slot">
+            <strong>Capture 2 : Page Quizz (quizz.html)</strong><br>
+            <small>Affichage des questions et du résultat corrigé.</small>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="screenshot-slot">
+            <strong>Capture 3 : Parcours / Compétences</strong><br>
+            <small>Chronologie, tableaux et barres de progression.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Hébergement GitHub Pages &amp; Conclusion</h2>
+      <p>
+        Le site est conçu pour être hébergé gratuitement sur <strong>GitHub Pages</strong> sans aucune dépendance serveur.
+        Ce projet m'a permis de consolider la maîtrise de la sémantique HTML5, du design responsive avec Bootstrap 5 et de
+        la programmation événementielle en JavaScript.
+      </p>
+      <p class="mb-0"><strong>Lien GitHub Pages :</strong> <code>https://&lt;votre-username&gt;.github.io/&lt;nom-du-depot&gt;/</code></p>
+    </section>
+  </main>
+</body>
+</html>
